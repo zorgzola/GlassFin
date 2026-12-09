@@ -4999,28 +4999,3 @@ html body { background: #090d30 !important; }
   -webkit-backdrop-filter: blur(12px) !important;
   backdrop-filter: blur(12px) !important;
 }
-/* ==== FSplayer: TV mode without the enlarged layout ==== */
-/* Jellyfin keeps remote/keyboard navigation on its layoutManager.tv flag.
-   These rules only neutralise the layout-tv visuals so TV mode looks like the
-   desktop layout instead of scaling the whole page to 125% and hiding the
-   desktop detail page parts. */
-html.layout-tv { font-size: 93% !important; }
-html.layout-tv .skinHeader { position: fixed !important; }
-html.layout-tv .itemBackdrop { display: block !important; }
-html.layout-tv .detailLogo { display: block !important; }
-html.layout-tv .itemDetailPage { padding-top: 0 !important; }
-html.layout-tv .detailVerticalSection { margin-bottom: 0 !important; }
-html.layout-tv .detailImageContainer .card {
-  left: 3.3% !important;
-  top: -12.96em !important;
-  margin-bottom: -12.96em !important;
-  margin-right: 0 !important;
-}
-html.layout-tv .sectionTabs { width: 100% !important; }
-html.layout-tv .mouseIdle,
-html.layout-tv .mouseIdle a,
-html.layout-tv .mouseIdle button,
-html.layout-tv .mouseIdle input,
-html.layout-tv .mouseIdle label,
-html.layout-tv .mouseIdle select,
-html.layout-tv .mouseIdle textarea { cursor: auto !important; }
