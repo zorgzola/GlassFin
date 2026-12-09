@@ -4950,3 +4950,52 @@ top: 60% !important;
     background-color: rgb(167 167 167 / 28%) !important;
 }
 /*----------- Jellyfin V12 Fix ----------- END*/
+
+/* ==== FSplayer: GlassFin tokens on Jellyfin 12 ==== */
+.MuiAppBar-root {
+  background: rgba(30, 40, 54, .80) !important;
+  -webkit-backdrop-filter: blur(5px) saturate(1.15) !important;
+  backdrop-filter: blur(5px) saturate(1.15) !important;
+  border-bottom: 1px solid hsl(214 13% 32%) !important;
+}
+html body { background: #090d30 !important; }
+#itemBackdrop { margin-top: -64px !important; }
+#itemDetailPage .detailPageWrapperContainer,
+#itemDetailPage .detailPagePrimaryContainer,
+#itemDetailPage .detailSection,
+#itemDetailPage .detailSectionContent { background: transparent !important; }
+#itemDetailPage .detailSection,
+#itemDetailPage .layout-desktop .detailSection,
+#itemDetailPage .layout-mobile .detailSection {
+  display: block !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
+}
+#itemDetailPage .detailSectionContent,
+#itemDetailPage .detailSection .trackSelections,
+#itemDetailPage .detailSection .trackSelections.focuscontainer-x,
+#itemDetailPage .detailSection .itemDetailsGroup {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  order: initial !important;
+}
+#itemDetailPage .itemDetailsGroup,
+#itemDetailPage .trackSelections {
+  background: transparent !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  backdrop-filter: blur(10px) !important;
+  border: none !important;
+  border-radius: .5em !important;
+  box-shadow: inset 0 0 0 0.06em hsl(214 13% 32%), .1em .1em .15em rgba(0,0,0,.30) !important;
+}
+.MuiDialog-paper, .MuiMenu-paper {
+  background: rgba(30, 40, 54, .90) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  backdrop-filter: blur(12px) !important;
+}
+.MuiDrawer-paper {
+  background: rgba(30, 40, 54, .92) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  backdrop-filter: blur(12px) !important;
+}
